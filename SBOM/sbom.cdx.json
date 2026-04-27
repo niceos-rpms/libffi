@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceware.org/libffi/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libffi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libffi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "81c43065b33c840af31d99fbf4bdb5829d1d88c1ec235d5a45f8d524bb05b970"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cff571c431b46e68b11d09525decd59eb7d8dec37076c61f9aed7b338b310e6e"
+        }
+      ],
+      "purl": "pkg:rpm/libffi@3.5.2-1",
+      "type": "library",
+      "version": "3.5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f3a3082a23b37c293a4fcd1053147b371f2ff91fa7ea1b2a52e335676bac82dc"
+        }
+      ],
+      "name": "libffi-3.5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libffi-3.5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceware.org/libffi/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libffi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libffi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "81c43065b33c840af31d99fbf4bdb5829d1d88c1ec235d5a45f8d524bb05b970"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cff571c431b46e68b11d09525decd59eb7d8dec37076c61f9aed7b338b310e6e"
+        }
+      ],
+      "purl": "pkg:rpm/libffi@3.5.2-1",
+      "type": "library",
+      "version": "3.5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

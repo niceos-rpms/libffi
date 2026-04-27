@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libffi-3.5.2.tar.gz",
+      "gost12": "f4560c26de0abac65e2286b0f2413f8d9ba732f3ed2cf93854a118c2f252bfae",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libffi-3.5.2.tar.gz",
+      "remote_url": "https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz",
+      "sha256": "f3a3082a23b37c293a4fcd1053147b371f2ff91fa7ea1b2a52e335676bac82dc",
+      "size": 1423124,
+      "token": "https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz",
+      "wanted": "libffi-3.5.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libffi",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.5.2-1",
+    "name": "libffi",
+    "release": "1",
+    "version": "3.5.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libffi.spec",
+    "gost12": "4272467c299e4dd567418ad08258e7ee0f37df06377fcbfe5df9780f950be920",
+    "preprocessed_sha256": "25306561ec821b78a4cd152bf7d317cb071b2ba7c930a2282d748e3d6bcc5004",
+    "sha256": "81c43065b33c840af31d99fbf4bdb5829d1d88c1ec235d5a45f8d524bb05b970"
+  }
+}
